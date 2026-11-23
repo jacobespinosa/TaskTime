@@ -1,4 +1,4 @@
-import supabase from "../lib/supabase";
+import supabase from "../lib/supabase.js";
 
 async function requireAuth(req, res, next) {
     const authHeader = req.header('authorization');
@@ -27,7 +27,7 @@ async function requireAuth(req, res, next) {
 
         next();
     } catch (error) {
-        console.log("Authentication error:", error);
+        console.error("Authentication error:", error);
 
         return res.status(500).json({
             error: "Internal server error"

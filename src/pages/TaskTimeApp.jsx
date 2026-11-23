@@ -288,9 +288,9 @@ function TaskTimeApp({ demoMode = false }) {
                 isArchived: false,
                 progressTracking: isTracking
                 ? {
-                currentValue: 0,
-                goalValue: Number(goal),
-                unit: unit.trim() 
+                    currentValue: 0,
+                    goalValue: Number(goal),
+                    unit: unit.trim() 
                 }
                 : null
             }]
