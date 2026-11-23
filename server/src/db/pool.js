@@ -10,7 +10,7 @@ if (!process.env.DATABASE_URL) {
 const pool = new Pool({
     connectionString: process.env.DATABASE_URL,
     max: 5,
-    connectionTimeoutMillis: 5000,
+    connectionTimeoutMillis: 20000,
     ssl: {
         rejectUnauthorized: true,
         ca: fs.readFileSync("./certs/prod-ca-2021.crt", "utf8")
