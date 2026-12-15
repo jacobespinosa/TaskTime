@@ -13,7 +13,7 @@ import { formatMinutesHHMMIncludeZero } from '../utils/timeUtils';
 
 function CalendarPage({tasksByDate, taskActions, projects}) {
     const [ visibleWeekStart, setVisibleWeekStart ] = useState(getCurrentWeekStart());
-    const [ isPieChartHovered, setIsPieChartHovered ] = useState(false)
+    const [ isPieChartHovered, setIsPieChartHovered ] = useState(false);
 
     const {
         handleCreateTask,

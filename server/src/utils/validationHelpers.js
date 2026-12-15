@@ -11,11 +11,17 @@ export const validProjectObject = (object) => {
     else if (typeof object.color !== "string" || !hexColorRegex.test(object.color)) {
         return false;
     }
+    else if (typeof object.isArchived !== "boolean") {
+        return false;
+    }
     else if (object.progressTracking != null) {
         if (!isValidObject(object.progressTracking)) {
             return false;
         }
         else if (!Number.isSafeInteger(object.progressTracking.goalValue) || object.progressTracking.goalValue < 1) {
+            return false;
+        }
+        else if (!Number.isSafeInteger(object.progressTracking.currentValue) || object.progressTracking.currentValue < 0) {
             return false;
         }
         else if (!isValidString(object.progressTracking.unit)) {
@@ -24,6 +30,8 @@ export const validProjectObject = (object) => {
     }
     return true;
 }
+
+
 
 export const isValidObject = (object) => {
     return typeof object === "object" && object !== null && !Array.isArray(object);
