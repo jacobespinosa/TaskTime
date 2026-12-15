@@ -31,12 +31,18 @@ const tasksByDate = {
     ]
 };
 
-Task properties
-Property	    Type	            Description
-id	            Number	            Unique task identifier
-name	        String	            Task name
-projectId	    Number/null	        Associated project
-time	        Number	            Estimated duration in minutes
-isDone	        Boolean	            Whether the task is completed
-dueDate	        String	            Task deadline (YYYY-MM-DD)
-dateCompleted	String (optional)	Date the task was completed
+Project:
+
+{​​
+    color: "#DC143C",
+    id: 2,
+    isArchived: false,
+    name: "LeetCode",
+    progressTracking: {
+        currentValue: 84,
+        goalValue: 200,
+        isEnabled: true, 
+        unit: "problems",
+    }
+    timeSpent: 174840,
+}​​
